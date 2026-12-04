@@ -3,14 +3,14 @@ layout: post
 title: Séance État environnemental
 shorttitle: État environnemental
 date: 2026-12-17
-description: La séance « État environnemental » du séminaire des doctorant·e·s du CIRCEE se tient le jeudi 17 décembre, de 13h30 à 17h30, au CIRED, en salle de conférence et en hybride !
+description: La séance « État environnemental » du séminaire des doctorant·e·s du CIRCEE se tient le jeudi 17 décembre, de 13h30 à 17h30, à SciencesPo Paris, Campus Saint-Thomas salle B01 et en hybride !
 tags: etat-environnemental
 categories: session
-place: de 13h30 à 17h30 au CIRED et en ligne
+place: de 13h30 à 17h30 à SciencesPo Paris et en ligne
 poster: Séance8_Etat.webp
 ---
 
-Notez dans vos agendas : la séance « État environnemental » du séminaire des doctorant·e·s du CIRCEE aura lieu le jeudi 17 décembre, de 13h30 à 17h30, au CIRED, en salle de conférence.
+Notez dans vos agendas : la séance « État environnemental » du séminaire des doctorant·e·s du CIRCEE aura lieu le jeudi 17 décembre, de 13h30 à 17h30, à SciencesPo Paris ([Campus Saint-Thomas](https://maps.app.goo.gl/QtA6fkSG2p4hZTrU9), Salle BO1).
 
 La séance se tiendra également en hybride. Les informations pour suivre la séance à distance sont disponibles sur le site du séminaire.
 
