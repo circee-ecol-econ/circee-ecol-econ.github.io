@@ -36,7 +36,7 @@ La séance se tiendra également en hybride. Les informations pour suivre la sé
 ## Table ronde 2 à 15h15 : Face à l’inertie des politiques écologiques, quelles transformations de l’État ?
 
 [Marius BICKHARDT](https://www.sciencespo.fr/centre-etudes-europeennes/fr/annuaire/bickhardt-marius/), doctorant au CEE, Sciences Po  
-[Samuel LAVAL](https://www.ecologie.gouv.fr/presse/briefing-presse-presentiel-decarbonation-electrification-strategie-nationale-bas-carbone), chef de projet SNBC à la DGEC (selon l'affiche)  
+[Samuel LAVAL](https://www.ecologie.gouv.fr/presse/briefing-presse-presentiel-decarbonation-electrification-strategie-nationale-bas-carbone), directeur de projet SNBC à la DGEC (selon l'affiche)  
 [Léa FALCO](https://www.centre-cired.fr/theses-en-cours/), doctorante au CIRED et à l'ENPC
 
 *Animation :* Julien SALAMA et Philippine CEDRONE
