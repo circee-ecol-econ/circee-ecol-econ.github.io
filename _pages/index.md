@@ -9,6 +9,9 @@ subtitle: "Liste des séances passées et à venir"
 
 Bienvenue sur le site du Séminaire du CIRCEE. Pour ne rien rater des nouvelles séances, n'hésitez pas à vous inscrire à la newsletter du séminaire sur [Groupes Renater](https://groupes.renater.fr/sympa/subscribe/seminaire-circee). 
 
+# Le CIRCEE recrute pour l'année 2027 qui vient !
+
+Tu es masterant·e, doctorant·e ou jeune chercheur·euse ? N'hésite pas à nous contacter sur l'adresse suivante : [ecohesion@proton.me](mailto:ecohesion@proton.me).
 
 # Prochaine Séance
 
